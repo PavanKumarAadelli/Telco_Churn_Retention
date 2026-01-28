@@ -40,7 +40,7 @@ This approach incorporates economic constraints. It compares the `Expected_Loss`
 ### Profitability Comparison
 The financial impact of shifting from a Blind Strategy to a Smart Strategy is substantial. By targeting only the customers where the retention cost is justified by the potential loss, the company significantly increases its Net Profit.
 
-![Comparison: Strategy Impact on Profit]([Strategy.png])
+[Strategy.png]
 
 **Net Profit Breakdown:**
 *   🟩 **Smart Strategy (Financial Model):** **$274,838**
@@ -53,7 +53,7 @@ The scatter plot below visualizes the decision-making process for the Smart Stra
 *   **X-Axis (Cost to Save):** How much the discount costs us.
 *   **Decision Boundary:** The diagonal dashed line represents the "Break-even Point".
 
-![The Profitability Matrix: Which Customers Should We Save?]([Matrix.png])
+[Matrix.png]
 
 **Interpretation:**
 *   🟢 **Green Dots (Offer Discount):** High-value customers where the expected loss outweighs the retention cost. These are our top priority.
